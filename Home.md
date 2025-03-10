@@ -1,0 +1,3 @@
+Welcome to the XIXUM-modeler wiki!
+
+more input comes here soon...
